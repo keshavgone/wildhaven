@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WildHaven Zoo — 150+ animals, daily wildlife shows, and 20% off online passes." />
+  <title>WildHaven Zoo | Get Wild</title>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-warning" href="#">🦁 WildHaven</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="#zones">Zones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#passes">Passes</a></li>
+          <li class="nav-item">
+            <a href="tickets.html" target="_blank" rel="noopener" class="btn btn-warning btn-sm fw-bold px-3 mt-1 mt-md-0">
+              Book Now
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero d-flex align-items-center text-white text-center">
+    <div class="container py-5">
+      <span class="badge bg-warning text-dark mb-2">🔥 20% Off Online Tickets</span>
+      <h1 class="display-4 fw-bold">150+ Wild Species. One Unforgettable Day.</h1>
+      <p class="lead my-3">Walk with giants, spot big cats, and catch live feeding shows daily.</p>
+      <a href="tickets.html" target="_blank" rel="noopener" class="btn btn-warning btn-lg fw-bold px-4">
+        Grab Your Pass
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Interactive Zones (Pure HTML + CSS) -->
+    <section id="zones" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-1">Top Zones</h2>
+        <p class="text-center text-muted small mb-4">Hover to zoom or click "Quick Fact" on any animal</p>
+        <div class="row g-4">
+
+          <!-- Lion -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm zoo-card">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=700&q=75" class="card-img-top" alt="Lion in savanna" loading="lazy" width="700" height="450" />
+                <span class="img-badge">Savanna</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold">Savanna Ridge</h3>
+                <p class="text-muted small mb-2">Lions, cheetahs & giraffes. Feeding at 11:30 AM.</p>
+                <details class="animal-fact">
+                  <summary class="small fw-semibold text-success">Quick Fact</summary>
+                  <p class="small text-muted mt-1 mb-0">A lion's roar can be heard up to 5 miles away across open grass.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+
+          <!-- Elephant -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm zoo-card">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=700&q=75" class="card-img-top" alt="Elephant in sanctuary" loading="lazy" width="700" height="450" />
+                <span class="img-badge">Canopy</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold">Elephant Valley</h3>
+                <p class="text-muted small mb-2">Asian elephants & river splash at 2:00 PM.</p>
+                <details class="animal-fact">
+                  <summary class="small fw-semibold text-success">Quick Fact</summary>
+                  <p class="small text-muted mt-1 mb-0">An elephant's trunk has over 40,000 muscles and works like a snorkel.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+
+          <!-- Penguin -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm zoo-card">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=700&q=75" class="card-img-top" alt="Penguins on ice" loading="lazy" width="700" height="450" />
+                <span class="img-badge">Polar</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5 fw-bold">Penguin Bay</h3>
+                <p class="text-muted small mb-2">Underwater viewing & dive show at 4:15 PM.</p>
+                <details class="animal-fact">
+                  <summary class="small fw-semibold text-success">Quick Fact</summary>
+                  <p class="small text-muted mt-1 mb-0">Emperor penguins can hold their breath underwater for over 20 minutes.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Passes -->
+    <section id="passes" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Day Passes</h2>
+        <div class="row g-4 justify-content-center text-center">
+          <div class="col-sm-6 col-md-4">
+            <div class="card p-4 h-100">
+              <h3 class="h5 fw-bold">Kid / Senior</h3>
+              <p class="display-6 fw-bold text-success my-2">$14</p>
+              <p class="text-muted small">Full zoo entry + keeper talks</p>
+              <a href="tickets.html" target="_blank" rel="noopener" class="btn btn-outline-dark mt-auto">Select</a>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4">
+            <div class="card p-4 h-100 border-warning border-2">
+              <h3 class="h5 fw-bold">Adult Pass</h3>
+              <p class="display-6 fw-bold text-success my-2">$22</p>
+              <p class="text-muted small">Entry + safari tram + shop discount</p>
+              <a href="tickets.html" target="_blank" rel="noopener" class="btn btn-warning fw-bold mt-auto">Select</a>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4">
+            <div class="card p-4 h-100">
+              <h3 class="h5 fw-bold">Family of 4</h3>
+              <p class="display-6 fw-bold text-success my-2">$64</p>
+              <p class="text-muted small">2 adults, 2 kids + parking + tokens</p>
+              <a href="tickets.html" target="_blank" rel="noopener" class="btn btn-outline-dark mt-auto">Select</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white-50 text-center py-3 small">
+    Open Daily 9 AM – 6:30 PM • © 2026 WildHaven Zoo
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+</body>
+</html>

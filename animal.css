@@ -1,0 +1,62 @@
+:root {
+  --zoo-green: #143625;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  min-height: 75vh;
+  background:
+    linear-gradient(rgba(20, 54, 37, 0.75), rgba(20, 54, 37, 0.75)),
+    url('https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=1400&q=75') center/cover;
+}
+
+.zoo-card {
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.zoo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.zoo-card img {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.zoo-card:hover img {
+  transform: scale(1.08);
+}
+
+.img-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(20, 54, 37, 0.85);
+  color: #ffc107;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.zoo-card:hover .img-badge {
+  background: #ffc107;
+  color: #143625;
+  transform: scale(1.05);
+}
+
+.animal-fact summary {
+  cursor: pointer;
+}
